@@ -21,8 +21,14 @@ Related to nutritional analysis, a French businessman also developed a portable 
 
 Overall, the analysis has shifted from phone-based applications to wearable or portable devices that enable a more well-rounded analyses of food nutritions. Through these innovations, we can expect to better track our nutrition intake and enjoy a safer and pleasant eating experience with less worrying of overeating or allergic reactions.
 
+
+## References
 [1] https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2025.1501946/full
+
 [2] https://pmc.ncbi.nlm.nih.gov/articles/PMC11314244/
-[3] https://engineering.nyu.edu/news/ai-food-scanner-turns-phone-photos-nutritional-analysis#:~:text=NYU%20Tandon%20researchers%20develop%20technology,%2C%20protein%2C%20carbohydrates%20and%20fat.
+
+[3] https://engineering.nyu.edu/news/
+ai-food-scanner-turns-phone-photos-nutritional-analysis#:~:text=NYU%20Tandon%20researchers%20develop%20technology,%2C%20protein%2C%20carbohydrates%20and%20fat.
 [4] https://androidguys.com/news/amazfit-ces-2026-active-max-v1tal-food-camera-helio-glasses-concepts/
+
 [5] https://www.straitstimes.com/world/ces-2026-health-tech-firms-showcase-wearables-portable-gadgets-for-self-monitoring-and-care
